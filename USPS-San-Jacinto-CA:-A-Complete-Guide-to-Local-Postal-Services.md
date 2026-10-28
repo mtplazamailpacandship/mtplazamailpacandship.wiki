@@ -8,7 +8,7 @@ When you need mailing, shipping or package services, knowing where to find the r
 
 The United States Postal Service gives a variety of services for both business needs. Depending on the location, customers can usually access First-Class Mail, Priority Mail, Priority Mail Express, package shipping, certified mail, money orders and other postal services. Some locations may also give PO Box services and extra mailing solutions.
 
-For residents looking for a _**[USPS San Jacinto Post Office](https://mtplazamailpacandship.com/)**_, checking the available services and operating hours before making a trip is important. Service availability can vary between facilities, so confirming details ahead of time can help you avoid delays. _**Call - 9519275570 **_ to verify operating hours and ask about the postal services you need before visiting.
+For residents looking for a _**[USPS San Jacinto Post Office](https://mtplazamailpacandship.com/)**_, checking the available services and operating hours before making a trip is important. Service availability can vary between facilities, so confirming details ahead of time can help you avoid delays. _**Call-9519275570**_ to verify operating hours and ask about the postal services you need before visiting.
 
 **Mailing and Shipping Made Easier**
 
